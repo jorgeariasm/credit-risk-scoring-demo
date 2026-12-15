@@ -38,7 +38,8 @@ El proyecto integra tres áreas tecnológicas:
 - **ML Deployment:** despliegue de modelos mediante una API REST desarrollada con FastAPI y una aplicación interactiva en Streamlit.
 - **IA generativa:** integración de OpenAI Responses API con un servidor MCP personalizado.
 
-<img width="675" height="668" alt="image" src="https://github.com/user-attachments/assets/e89b5990-1953-4e1d-8e42-f3007d69086b" />
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/d974cb60-cb71-40bb-a4cf-511210e824e5" />
+
 
 El servidor MCP reutiliza los modelos predictivos existentes para generar, evaluar, filtrar y ordenar escenarios alternativos de financiación.
 
